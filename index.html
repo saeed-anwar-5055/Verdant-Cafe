@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14251e">
+  <meta name="description" content="Verdant Cafe & Bakery — always taste better. Discover handcrafted coffee, artisan pastries and luxury bakery favourites in Karachi.">
+  <title>Verdant — Cafe & Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A LITTLE MOMENT OF INDULGENCE <span>✦</span> KARACHI, PAKISTAN</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Verdant home"><span class="brand-mark">V.</span><span>VERDANT<small>CAFÉ & BAKERY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="accountBtn" aria-label="Account">♙</button>
+      <button class="cart-button" id="cartOpen">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE ART OF SLOW LIVING</p>
+        <h1>Always<br><em>taste</em> better.</h1>
+        <p class="hero-text">Thoughtfully crafted coffee, delicate pastries and little luxuries made to turn ordinary moments into something beautiful.</p>
+        <div class="hero-cta"><a class="btn btn-dark" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#story">Discover Verdant</a></div>
+        <div class="hero-note"><span class="note-line"></span><span>FRESHLY MADE · BEAUTIFULLY SERVED</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=1200&q=90" alt="Elegant cafe coffee and pastry"></div>
+        <div class="floating-stamp"><span>MADE WITH</span><strong>♥</strong><span>INTENTION</span></div>
+        <div class="hero-caption">01 / A DAILY RITUAL</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO SAVOR</span><span>↓</span><span>EST. IN KARACHI</span></div>
+    </section>
+
+    <section class="intro section-pad">
+      <p class="eyebrow">A PLACE TO PAUSE</p>
+      <h2>Good things take time.<br><em>Great taste takes care.</em></h2>
+      <p>At Verdant, every cup is a considered ritual and every bite is a little celebration. From buttery layers to beautifully balanced brews, we make room for the finer things.</p>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOUR CRAVINGS</p><h2>The <em>menu</em></h2></div>
+        <a class="text-link" href="#contact">Need a recommendation? ↗</a>
+      </div>
+      <div class="menu-tools">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="category-tab active" data-category="All">All favourites</button>
+          <button class="category-tab" data-category="Coffee">Coffee</button>
+          <button class="category-tab" data-category="Bakery">Bakery</button>
+          <button class="category-tab" data-category="Desserts">Desserts</button>
+          <button class="category-tab" data-category="Brunch">Brunch</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="Search the menu..." aria-label="Search menu"></label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="menu-footnote">Prepared fresh. Served with a little extra love.</p>
+    </section>
+
+    <section class="feature-banner">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=1200&q=90" alt="Beautifully plated breakfast"></div>
+      <div class="feature-copy"><p class="eyebrow">THE VERDANT EXPERIENCE</p><h2>Every detail,<br><em>a delight.</em></h2><p>Seasonal ingredients, elegant flavours and a welcoming atmosphere. Find your favourite corner and let the day unfold.</p><a class="btn btn-light" href="#story">The Verdant story <span>↗</span></a></div>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="story-top"><p class="eyebrow">OUR PHILOSOPHY</p><span>02 / MADE TO BE REMEMBERED</span></div>
+      <div class="story-grid"><div><h2>Not just a café.<br><em>Your everyday escape.</em></h2></div><div><p>Verdant brings together the warmth of a neighbourhood café and the polish of a modern patisserie. We believe the smallest details matter: a perfectly pulled espresso, a flaky croissant, a warm welcome.</p><p>Come for a quick coffee. Stay for the moment.</p></div></div>
+      <div class="values"><div><strong>01</strong><h3>Thoughtful craft</h3><p>Made with care, from first pour to final crumb.</p></div><div><strong>02</strong><h3>Beautifully simple</h3><p>Quality ingredients. Honest flavours. No fuss.</p></div><div><strong>03</strong><h3>Warm hospitality</h3><p>A familiar welcome, every single visit.</p></div></div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div><p class="eyebrow">COME SAY HELLO</p><h2>Your table<br><em>is waiting.</em></h2><p class="contact-copy">For orders, questions or a little help choosing, we’re just a message away.</p><a class="btn btn-dark" href="https://wa.me/923168920170" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+      <div class="contact-card"><div><span>FIND US</span><strong>Karachi, Pakistan</strong></div><div><span>CALL / WHATSAPP</span><strong>0316 8920170</strong></div><div><span>EMAIL</span><strong>saeed1anwar580@gmail.com</strong></div><div><span>FOLLOW THE GOODNESS</span><strong>@verdant.cafe</strong></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">V.</span><span>VERDANT<small>CAFÉ & BAKERY</small></span></a><span>ALWAYS TASTE BETTER.</span><span>© <span id="year"></span> VERDANT. MADE WITH CARE.</span></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-btn" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Your bag is waiting for something lovely.</div></div>
+    <div class="cart-summary"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">Rs. 0</strong></div><p>Delivery charges, if any, will be confirmed on WhatsApp.</p><button class="btn btn-dark full-btn" id="checkoutBtn">Continue to checkout ↗</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal">
+      <button class="close-btn modal-close" data-close="checkoutModal">×</button>
+      <p class="eyebrow">ALMOST YOURS</p><h2>Delivery <em>details</em></h2>
+      <form id="checkoutForm">
+        <label>Full name<input name="customer" required placeholder="Your name"></label>
+        <label>Phone number<input name="phone" required type="tel" placeholder="03XX XXXXXXX"></label>
+        <label>Delivery address<textarea name="address" required rows="3" placeholder="House, street, area, Karachi"></textarea></label>
+        <label>Order notes <textarea name="notes" rows="2" placeholder="Any special requests? (optional)"></textarea></label>
+        <div class="payment-choice"><span>Payment method</span><strong>Cash on Delivery</strong></div>
+        <button class="btn btn-dark full-btn" type="submit">Place order on WhatsApp ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="accountModal">
+    <div class="modal account-modal"><button class="close-btn modal-close" data-close="accountModal">×</button><p class="eyebrow">WELCOME TO VERDANT</p><h2>Your <em>account</em></h2><form id="accountForm"><label>Your name<input name="name" required placeholder="Your name"></label><label>Phone number<input name="phone" required type="tel" placeholder="03XX XXXXXXX"></label><button class="btn btn-dark full-btn" type="submit">Continue</button></form><p class="small-note">This demo saves your name on this device only. No password or online account service is connected.</p></div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <a class="whatsapp-float" href="https://wa.me/923168920170?text=Hello%20Verdant%2C%20I%20would%20like%20to%20ask%20about%20your%20menu." target="_blank" rel="noopener" aria-label="Chat with Verdant on WhatsApp">◉</a>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
